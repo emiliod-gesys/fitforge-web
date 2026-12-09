@@ -53,6 +53,10 @@ export default function RootLayout({
         <title>{APP_NAME}</title>
         <meta name="application-name" content={APP_NAME} />
         <meta name="description" content={APP_PURPOSE_EN} />
+        <meta
+          name="business-profile-verification"
+          content="G5i-Xt4gb_WvmVz-L1d8_2W9SrcQK0jpBv9MBcdIgvY"
+        />
       </head>
       <body className="flex min-h-screen flex-col font-sans">
         <I18nShell>{children}</I18nShell>
